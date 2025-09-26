@@ -1,0 +1,28 @@
+Name,Owned,Power,GearTier,Level,Stars,RedStars,Speed,ISO
+Spider-Man (Stark Enhanced),TRUE,250000,16,95,7,5,140,Striker
+Doctor Doom (Astonishing X-Men),TRUE,245000,16,95,7,5,135,Skirmisher
+Black Cat (New Avenger),TRUE,242000,16,95,7,5,150,Raider
+Omega Red (Weapon X),TRUE,240000,16,95,7,5,130,Skirmisher
+Morgan Le Fay (Darkhold),TRUE,238000,16,95,7,5,138,Skirmisher
+Dormammu (Mystic),TRUE,235000,16,95,7,5,120,Healer
+Kang the Conqueror (Time Variance Authority),TRUE,232000,16,95,7,5,125,Skirmisher
+Red Hulk (Gamma),TRUE,230000,16,95,7,5,128,Striker
+Rogue (Uncanny X-Men),TRUE,228000,16,95,7,5,133,Skirmisher
+Archangel (Weapon X),TRUE,225000,16,95,7,5,140,Raider
+Black Bolt (Inhumans),FALSE,0,1,1,0,0,110,Striker
+Mantis (Guardians of the Galaxy),TRUE,185000,15,90,7,4,118,Healer
+Drax (Guardians of the Galaxy),TRUE,182000,15,90,7,4,112,Fortifier
+Gamora (Guardians of the Galaxy),TRUE,180000,15,90,7,4,130,Striker
+Groot (Guardians of the Galaxy),TRUE,175000,15,90,7,4,105,Fortifier
+Rocket Raccoon (Guardians of the Galaxy),TRUE,178000,15,90,7,4,125,Raider
+Star-Lord (Guardians of the Galaxy),TRUE,177000,15,90,7,4,120,Skirmisher
+Thanos (Black Order),TRUE,220000,16,95,7,5,122,Fortifier
+Ebony Maw (Black Order),FALSE,0,1,1,0,0,118,Healer
+Proxima Midnight (Black Order),TRUE,215000,16,95,7,5,140,Striker
+Corvus Glaive (Black Order),TRUE,213000,16,95,7,5,137,Raider
+Cull Obsidian (Black Order),TRUE,210000,16,95,7,5,115,Fortifier
+Hela (Asgardians),TRUE,208000,16,95,7,5,128,Skirmisher
+Loki (Asgardians),TRUE,205000,16,95,7,5,142,Skirmisher
+Thor (Asgardians),TRUE,200000,16,95,7,5,130,Raider
+Sif (Asgardians),TRUE,198000,16,95,7,5,125,Fortifier
+Heimdall (Asgardians),TRUE,195000,16,95,7,5,120,Healer

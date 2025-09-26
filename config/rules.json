@@ -1,0 +1,29 @@
+{
+  "modes": {
+    "War": { "weight": 1.0 },
+    "Crucible": { "weight": 0.9 },
+    "Raids": { "weight": 0.8 }
+  },
+  "scoring": {
+    "powerNorm": 0.6,
+    "synergyBoost": 0.3,
+    "roleBalancePenalty": 0.2,
+    "maxPenalty": 0.3
+  },
+  "constraints": {
+    "minGearTier": 10,
+    "minLevel": 70
+  },
+  "iso": {
+    "defaultsByRole": {
+      "Protector": "Fortifier",
+      "Support": "Healer",
+      "Controller": "Skirmisher",
+      "Blaster": "Raider",
+      "Brawler": "Striker"
+    },
+    "modeOverrides": {
+      "Raids": { "Support": "Healer" }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+MSF Team Builder - Design Index
+
+This file has been repurposed to point to the two living design documents:
+
+1) Detailed Plan (v1): `docs/plan-v1.md`
+   - Full architecture and feature set.
+   - Useful for long-term direction and comprehensive scope.
+
+2) MVP Plan (lowest complexity): `docs/mvp-plan.md`
+   - Focused on the simplest viable product for offline use.
+   - CSV-only import, greedy team recommendation, basic ISO advice.
+
+Next actions:
+- Start from `docs/mvp-plan.md` to implement the MVP.
+- Keep `docs/plan-v1.md` as the reference for future phases.
