@@ -4,6 +4,7 @@ import RosterTable from '../components/RosterTable'
 import { getCharacters } from '../lib/storage'
 import type { Character } from '../lib/types'
 import { Link } from 'react-router-dom'
+import ApiConnect from '../components/ApiConnect'
 
 export default function Roster() {
   const [characters, setCharacters] = useState<Character[]>([])
@@ -25,6 +26,8 @@ export default function Roster() {
   return (
     <section className="grid gap-6">
       <h2 className="text-xl font-semibold">Roster</h2>
+      {/* MSF API token management (inline, no popup) */}
+      <ApiConnect onChanged={load} />
       <RosterImport onImported={(r) => { setLastImport(`+${r.added} added, ${r.updated} updated`); load() }} />
       {lastImport && (
         <div className="text-sm text-emerald-300">Intel Ready — {lastImport}</div>
